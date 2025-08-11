@@ -21,7 +21,7 @@ Relevant informasjon angående rapporten til **Tall om Alkohol**
  [2024](https://folkehelsestats.github.io/toa/rus2024)
 
 
-## KFA
+## Kommunenes forvaltning av alkoholloven (KFA)
 Denne undersøkelsen sendes til kommunene, i henhold til §7-3  i alkoholforskriften. Undersøkelsen handler om kommunens arbeid med salgs- og skjenkesteder for alkohol, med utgangspunkt i de forpliktelsene alkoholloven og alkoholforskriften pålegger kommunene. 
 
 ### Generell info om dataoppsett, databehandling og kvalitetssikring:
@@ -38,18 +38,13 @@ Denne undersøkelsen sendes til kommunene, i henhold til §7-3  i alkoholforskri
 - Kvalitetssikring av salgs og skjenketider, om det er endringer kan man søke opp kommunens alkoholpolitiske handlingsplan evt. se om det har vært mediesaker om endringer i salgs- eller skjenketider.
 
 ## Taxfree-omsetning
-Taxfree-omsetningen fås i 2024 fra Travel Retain Norway (TRN) og Airport Retain Norway (ARN). TRN har omsetningen på taxfree på de største flyplassene, mens ARN har fra de mindre flyplassene.
+Taxfree-omsetningen fås i 2024 fra Travel Retain Norway (TRN) og Airport Retain Norway (ARN). Tallene benyttes for å gi tall på omsetning av alkohol og tobakk fra taxfree. TRN har omsetningen på taxfree på de største flyplassene, mens ARN har fra de mindre flyplassene. Over tid har det vært større endringer i både hvilke flyplasser som har omsetning ifm med utlandsreiser, samt kvoteendringer.
 
 For å beregne taxfree-omsetning, på lik linje med tidligere, er det behov for følgende data:
-- Omsetning av alkohol og tobakksvarer i l, kg og/eller stykk (sigaretter)
+- Omsetning av alkohol og tobakksvarer i l, kg og/eller stykk (sigaretter). Fås direkte fra TRN og ARN.
 - Passasjer-data etter ved ankomst (rute-fly og charter), avgang, bytte (transfer) og transitt. Dette hentes fra SSB.no
 - Særavgiftsrapporter, vinmonopolets salgsdata og SSBs alkoholstatistikk.
 
 ### Relevante endringer over tid:
 - Endring i vareførselreglene: https://www.regjeringen.no/no/aktuelt/endring-i-vareforselsreglene/id2952575/ / https://lovdata.no/dokument/LTI/forskrift/2022-12-20-2346. 
 
-### TRN
-- Filene fås direkte fra TRN
-
-### ARN
-- Filene fås direkte fra TRN
