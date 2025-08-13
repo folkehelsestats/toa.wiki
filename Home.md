@@ -22,7 +22,7 @@ Relevant informasjon angående rapporten til **Tall om Alkohol**
 
 
 ## Kommunenes forvaltning av alkoholloven (KFA)
-Denne undersøkelsen sendes til kommunene, i henhold til §7-3  i alkoholforskriften. Undersøkelsen handler om kommunens arbeid med salgs- og skjenkesteder for alkohol, med utgangspunkt i de forpliktelsene alkoholloven og alkoholforskriften pålegger kommunene. 
+Denne undersøkelsen sendes til kommunene, i henhold til §7-3  i alkoholforskriften. Undersøkelsen handler om kommunens arbeid med salgs- og skjenkesteder for alkohol, med utgangspunkt i de forpliktelsene alkoholloven og alkoholforskriften pålegger kommunene. Undersøkelsen er gjennomført årlig siden 1990 med unntak av 1998 og 1999. Svarprosenten er på 95-98 %. Informasjonen fra kommunene har varierende kvalitet.
 
 ### Generell info om dataoppsett, databehandling og kvalitetssikring:
 - Datafilene har to årstall i seg for å indikere året dataene er samlet inn og året dataene er samlet inn for. For eksempel: KFA_2023_2024_orginal indikerer at dataene er samlet inn i 2024, men tallene i datasettet gjelder for kommunenes forvaltning av alkoholloven i 2023. Tidligere filer fra har hatt ett årstall. Da er det viktig å være oppmerksom på hvilket år som er brukt i navngivelsen av fila. 
