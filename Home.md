@@ -5,7 +5,7 @@ Relevant informasjon angående rapporten til **Tall om Alkohol**
 - Info om undersøkelsen finnes hos [SSB](https://www.ssb.no/helse/undersokelsen-om-tobakk-og-rusmiddelbruk-i-norge)
 - Kart over filtreringsprosessen i spørreskjema kan ses [her](https://github.com/folkehelsestats/toa/blob/main/misc/toa.png)
 
-### Kodebok
+### Kodebok 
  [2012](https://folkehelsestats.github.io/toa/rus2012) 
  [2013](https://folkehelsestats.github.io/toa/rus2013)
  [2014](https://folkehelsestats.github.io/toa/rus2014)
