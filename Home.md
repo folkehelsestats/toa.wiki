@@ -46,5 +46,6 @@ For å beregne taxfree-omsetning, på lik linje med tidligere, er det behov for 
 - Særavgiftsrapporter, vinmonopolets salgsdata og SSBs alkoholstatistikk.
 
 ### Relevante endringer over tid:
-- Endring i vareførselreglene: https://www.regjeringen.no/no/aktuelt/endring-i-vareforselsreglene/id2952575/ / https://lovdata.no/dokument/LTI/forskrift/2022-12-20-2346. 
-
+- Fra og med 1. januar 2023: halvering av tobakkskvoten for personer som bor i Norge, fra  200 sigaretter eller 250 gram tobakk til 100 sigaretter eller 125 gram tobakk. https://www.regjeringen.no/no/aktuelt/endring-i-vareforselsreglene/id2952575/ / https://lovdata.no/dokument/LTI/forskrift/2022-12-20-2346. 
+- Fra og med 1. januar 2022: Byttekvoten for tobakk fjernes (mulighet for å bytte tobakkskvoten med 1,5 liter vin eller øl ekstra). https://kommunikasjon.ntb.no/pressemelding/17923333/endringer-i-alkohol--og-tobakkskvoten-fra-1-januar-2022?publisherId=17847994 
+- Fra og med 1. juli 2014: Innføring av "byttekvote" for tobakk: mulighet for å bytte tobakkskvoten med 1,5 liter vin eller øl/rusbrus. https://www.regjeringen.no/no/dokumenter/Prop-94-LS-2013-2014/id759716/?ch=6 
