@@ -7,7 +7,7 @@ Relevant informasjon angående rapporten til **Tall om Alkohol**
 
 ### Kodebok
 
-Se kodebok på denne adressen https://folkehelsestats.github.io/rusus/kodebok/rususXXXX hvor **XXXX** er årstallet f.eks for å se kodebok for 2025 så er URL-en https://folkehelsestats.github.io/rusus/kodebok/rusus2025.html 
+Alle kodebøkene ligger på en standardadresse: https://folkehelsestats.github.io/rusus/kodebok/rususXXXX der **XXXX** erstattes med årstallet. For eksempel: kodeboken for 2025 finnes på https://folkehelsestats.github.io/rusus/kodebok/rusus2025.html 
 
 For å se kodeboken for en annen årgang dvs. 2012 - 2024, endre årstallet i URL-en.
 
