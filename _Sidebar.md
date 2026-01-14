@@ -1,3 +1,5 @@
 [Intro](Home)
-[Rusus](Rusundersøkelsen)
+
+[Rusundersøkelsen](Rusundersøkelsen)
+
 [Kommunenes forvaltning av alkoholloven](KFA)
