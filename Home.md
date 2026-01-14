@@ -9,7 +9,7 @@ Relevant informasjon angående rapporten til **Tall om Alkohol**
 
 Alle kodebøkene ligger på en standardadresse: https://folkehelsestats.github.io/rusus/kodebok/rususXXXX der **XXXX** erstattes med årstallet. For eksempel: kodeboken for 2025 finnes på https://folkehelsestats.github.io/rusus/kodebok/rusus2025.html 
 
-For å se kodeboken for en annen årgang dvs. 2012 - 2024, endre årstallet i URL-en.
+For å se kodeboken for en annen årgang dvs. 2012 - 2024, bytt årstallet i URL-en.
 
 ## Kommunenes forvaltning av alkoholloven (KFA)
 Denne undersøkelsen sendes til kommunene, i henhold til §7-3  i alkoholforskriften. Undersøkelsen handler om kommunens arbeid med salgs- og skjenkesteder for alkohol, med utgangspunkt i de forpliktelsene alkoholloven og alkoholforskriften pålegger kommunene. Undersøkelsen er gjennomført årlig siden 1990 med unntak av 1998 og 1999. Svarprosenten er på 95-98 %. Informasjonen fra kommunene har varierende kvalitet.
