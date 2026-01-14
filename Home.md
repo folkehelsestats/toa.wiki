@@ -5,21 +5,11 @@ Relevant informasjon angående rapporten til **Tall om Alkohol**
 - Info om undersøkelsen finnes hos [SSB](https://www.ssb.no/helse/undersokelsen-om-tobakk-og-rusmiddelbruk-i-norge)
 - Kart over filtreringsprosessen i spørreskjema kan ses [her](https://github.com/folkehelsestats/toa/blob/main/misc/toa.png)
 
-### Kodebok 
- [2012](https://folkehelsestats.github.io/toa/rus2012) 
- [2013](https://folkehelsestats.github.io/toa/rus2013)
- [2014](https://folkehelsestats.github.io/toa/rus2014)
- [2015](https://folkehelsestats.github.io/toa/rus2015)
- [2016](https://folkehelsestats.github.io/toa/rus2016)
- [2017](https://folkehelsestats.github.io/toa/rus2017)
- [2018](https://folkehelsestats.github.io/toa/rus2018)
- [2019](https://folkehelsestats.github.io/toa/rus2019)
- [2020](https://folkehelsestats.github.io/toa/rus2020)
- [2021](https://folkehelsestats.github.io/toa/rus2021)
- [2022](https://folkehelsestats.github.io/toa/rus2022)
- [2023](https://folkehelsestats.github.io/toa/rus2023)
- [2024](https://folkehelsestats.github.io/toa/rus2024)
+### Kodebok
 
+Se kodebok på denne adressen https://folkehelsestats.github.io/rusus/kodebok/rususXXXX hvor **XXXX** er årstallet f.eks for å se kodebok for 2025 så er URL-en https://folkehelsestats.github.io/rusus/kodebok/rusus2025.html 
+
+For å se kodeboken for en annen årgang dvs. 2012 - 2024, endre årstallet i URL-en.
 
 ## Kommunenes forvaltning av alkoholloven (KFA)
 Denne undersøkelsen sendes til kommunene, i henhold til §7-3  i alkoholforskriften. Undersøkelsen handler om kommunens arbeid med salgs- og skjenkesteder for alkohol, med utgangspunkt i de forpliktelsene alkoholloven og alkoholforskriften pålegger kommunene. Undersøkelsen er gjennomført årlig siden 1990 med unntak av 1998 og 1999. Svarprosenten er på 95-98 %. Informasjonen fra kommunene har varierende kvalitet.
