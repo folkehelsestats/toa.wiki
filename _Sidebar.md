@@ -4,4 +4,4 @@
 
 [Kommunenes forvaltning av alkoholloven](KFA)
 
-[Befolkningsundersøkelsen om alkohol og cannabis] (Befolkningsundersøkelsen)
+[Befolkningsundersøkelsen](https://github.com/folkehelsestats/toa.wiki.git) (Befolkningsundersøkelsen)
