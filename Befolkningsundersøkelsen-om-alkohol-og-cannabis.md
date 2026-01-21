@@ -6,3 +6,4 @@
 * Utvalget er trukket fra et representativt panel. 
 * Vektingsvariabel i datafila kommer fra Opinion/Verian. Vektingsvariabelen vekter etter kjønn, alder og firedelt landsdel.
 
+* Deltakere over tid:`test`
