@@ -6,7 +6,7 @@
 * Utvalget er trukket fra et representativt panel. 
 * Vektingsvariabel i datafila kommer fra Opinion/Verian. Vektingsvariabelen vekter etter kjønn, alder og firedelt landsdel.
 
-* Deltakere over tid:
+* Deltakerantall over tid:
 > * 2015: N=1212
 > * 2017: N=1227
 > * 2018: N=1208
@@ -16,3 +16,5 @@
 > * 2023: N=1203
 > * 2024: N=1214
 > * 2025: N=1502
+
+* 2025-undersøkelsen: Den ble gjennomført i november 2025, på web i befolkningspanel (Norstatpanelet). Målgruppen er vefolkningen i Norge som er 18 år eller eldre. Tilfeldig landsrepresentativt utvalg.
