@@ -4,7 +4,7 @@
 * Undersøkelsen gjennomføres av en ekstern aktør på vegne av Helsedirektoratet. I årene 2015-2023 gjennomførte Opinion undersøkelsen etter oppdrag fra Helsedirektoratet, mens det i 2024 var Verian. I 2025 gjennomførte Opinion undersøkelsen. 
 
 * Utvalget er trukket fra et representativt panel. 
-* Vektingsvariabel i datafila kommer fra Opinion/Verian. Vektingsvariabelen vekter etter kjønn, alder og firedelt landsdel.
+* Vektingsvariabel i datafila kommer fra Opinion/Verian. Vektingsvariabelen vekter etter kjønn, alder og geografi (landsdel).
 
 * Deltakerantall over tid:
 > * 2015: N=1212
