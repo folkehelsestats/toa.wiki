@@ -1,0 +1,1 @@
+Denne siden beskriver beregning av salg av alkohol fra Taxfree
