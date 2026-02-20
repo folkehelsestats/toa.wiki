@@ -1,5 +1,9 @@
-Denne siden beskriver beregning av salg av alkohol fra Taxfree. Vær oppmerksom på kvote-endringer som kan påvirke omsetning i Taxfree-handelen, som f.eks.:
-* 1. januar 2022 endres kvoten for hva du kan ta med til Norge uten å fortolle. Muligheten til å bytte tobakkskvoten med 1,5 liter vin eller øl ekstra blir borte fra 2022. [Endringer i alkohol- og tobakkskvoten fra 1. januar 2022 | Tolletaten](https://kommunikasjon.ntb.no/pressemelding/17923333/endringer-i-alkohol--og-tobakkskvoten-fra-1-januar-2022?publisherId=17847994)
+Denne siden beskriver beregning av salg av alkohol fra Taxfree. 
+
+# Kvoteendringer
+Vær oppmerksom på kvote-endringer som kan påvirke omsetning i Taxfree-handelen, som f.eks.:
+* 1. januar 2022 endres kvoten for hva du kan ta med til Norge uten å fortolle. Muligheten til å bytte tobakkskvoten med 1,5 liter vin eller øl ekstra blir borte fra 2022. [Endringer i alkohol- og tobakkskvoten fra 1. januar 2022 | Tolletaten](https://kommunikasjon.ntb.no/pressemelding/17923333/endringer-i-alkohol--og-tobakkskvoten-fra-1-januar-2022?publisherId=17847994). "Byttekvoten" ble innført 1. juli 2014. [Endring av avgiftsfrie kvotar ved privat innførsel av alkohol og tobakk](https://www.regjeringen.no/no/dokumenter/Prop-94-LS-2013-2014/id759716/?ch=6) Byttekvoten gjorde at man kunn bytte hele tobakkskvoten med maksimalt 1,5 liter vin eller øl. 
+
 
 # Datakilder
 ## Omsetningstall
