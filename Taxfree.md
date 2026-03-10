@@ -20,6 +20,7 @@ Detalj på varegruppene kan variere mellom leverandører og slås sammen for å 
 
 ARN leverer omsetning etter følgende kategorier per 2022 (tidligere leveranser kan variere):
 * Aquavit (brennevin)
+* Armagnac (brennevin)
 * Beer (øl)
 * Brandy (brennevin)
 * Champagne (vin)
