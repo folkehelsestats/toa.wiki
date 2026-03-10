@@ -15,29 +15,30 @@ Omsetningstall leveres, der mulig, etter om salget gjelder i butikk ved ankomst 
 ## Varegrupper
 Detalj på varegruppene kan variere mellom leverandører og slås sammen for å få overordnede varegrupper på følgende nivå:
 * Brennevin
-* Vin
+* Vin (og hetvin)
 * Øl
 
 ARN leverer omsetning etter følgende kategorier per 2022 (tidligere leveranser kan variere):
-* Aquavit
-* Beer
-* Champagne
-* Clear Spirits
-* Cognac
-* Digestif & Aperitif
-* Fruitbrandy & Grappa
-* Fruity Spirits & Other Premix
-* Gin & Genever
-* Liqueur
-* Miscellaneous Spirit
-* Rum
-* Sherry & Port & Fruit
-* Sparkling wine
-* Tequila
-* Vermouth
-* Vodka
-* Whisk(e)y
-* Wine
+* Aquavit (brennevin)
+* Beer (øl)
+* Brandy (brennevin)
+* Champagne (vin)
+* Clear Spirits (brennevin)
+* Cognac (brennevin)
+* Digestif & Aperitif (brennevin)
+* Fruitbrandy & Grappa (brennevin)
+* Fruity Spirits & Other Premix (brennevin)
+* Gin & Genever (brennevin)
+* Liqueur (brennevin)
+* Miscellaneous Spirit (brennevin)
+* Rum (brennevin)
+* Sherry & Port & Fruit (hetvin)
+* Sparkling wine (vin)
+* Tequila (brennevin)
+* Vermouth (hetvin)
+* Vodka (brennevin)
+* Whisk(e)y (brennevin)
+* Wine (vin)
 
 TRN leverer etter følgende per 2022 (tidligere leveranser kan variere):
 * Strong Wine
