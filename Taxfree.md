@@ -44,6 +44,7 @@ ARN leverer omsetning etter følgende kategorier per 2022 (tidligere leveranser 
 TRN leverer etter følgende per 2022 (tidligere leveranser kan variere):
 * Strong Wine
 * Sparkling Wine
+* Table Wine
 * Spirits
 * Beer
 
