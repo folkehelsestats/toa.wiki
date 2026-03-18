@@ -87,3 +87,8 @@ For å estimere omsetning som tas med inn i Norge fra butikker på flyplasser hv
 Transit- og transferpassasjerene på lufthavnen telles to ganger.
 * Med kommersiell trafikk menes all trafikk som innebærer transport av passasjerer eller gods mot betaling. Det er: Passasjerflygning i regelbunden trafikk; Passasjerflygning ikke i regelbunden trafikk; Fraktflyging; Helikopterflyging til kontinentalsokkelen; Annen kommersiell helikopterflyging; og Annen kommersiell flyging.
 
+I tråd med FHIs kode benyttes passasjertall på følgende måte:
+* For å få AvgangRute så trekker man fra passasjerer i TransitRute fra AvgangRute
+* For å få AvgangCharter så trekker man fra transitCharter fra AvgangCharter
+* For å få AnkomstRute trekker man fra TransitRute fra AnkomstRute
+* For å få AnkomstCharter trekker man fra TransitCharter
