@@ -88,7 +88,14 @@ Transit- og transferpassasjerene på lufthavnen telles to ganger.
 * Med kommersiell trafikk menes all trafikk som innebærer transport av passasjerer eller gods mot betaling. Det er: Passasjerflygning i regelbunden trafikk; Passasjerflygning ikke i regelbunden trafikk; Fraktflyging; Helikopterflyging til kontinentalsokkelen; Annen kommersiell helikopterflyging; og Annen kommersiell flyging.
 
 I tråd med FHIs kode benyttes passasjertall på følgende måte:
+(1) Kun terminalpassasjerer ved ankomst og avgang:
 * For å få AvgangRute så trekker man fra passasjerer i TransitRute fra AvgangRute
 * For å få AvgangCharter så trekker man fra transitCharter fra AvgangCharter
 * For å få AnkomstRute trekker man fra TransitRute fra AnkomstRute
 * For å få AnkomstCharter trekker man fra TransitCharter
+
+(2) Ikke tell med tranfer dobbelt. Ikke tell transit:
+* For å få TotalRute legg sammen AvgangRute og AnkomstRute minus BytteRute
+* For å få TotalCharter legg sammen AvgangCharter og AnkomstCharter minus BytteCharter
+
+
