@@ -72,8 +72,13 @@ Fra tidligere leveranser er også Fagernes og Lakselv flyplass med.
 For å estimere omsetning som tas med inn i Norge fra butikker på flyplasser hvor det ikke skilles mellom butikker for ankomst og avgang, estimeres dette ved bruk av passasjertall fra de ulike flyplassene med omsetning. Passasjertall hentes fra ssb.no (https://www.ssb.no/statbank/table/08507/). Det benyttes tall for kommersiell trafikk: passasjerer om bord ved ankomst (fra rutefly/regelbunden trafikk og charter/passasjerflygning i ikke-regelbunden trafikk), og tilsvarende for avgang, bytte (transfer) og transitt. SSB har følgende relevante definisjoner (https://www.ssb.no/transport-og-reiseliv/luftfart/statistikk/lufttransport#om-statistikken):
 * Utenlandsflyging: Flyving mellom en norsk og utenlandsk lufthavn.
 * Flypassasjer: Avgrenset til 1 person og 1 flyging (en person og en reise mellom 2 lufthavner). Dette er ikke det same som en flyreise, da dette ofte kan væra en person på flere flyginger (mer enn 2 lufthavner) med transfer eller transit på en eller flere lufthavner.
-** Transitt-passasjer: Passasjerer som, ved ankomst til en flyplass, reiser videre med samme fly og samme rutenummer.
-** Transfer-passasjer: Passasjerer som, ved ankoms til en flyplass, reiser videre med et annet fly og et annet rutenummer. Passasjeren foretar et flybytte.
-* 
+> * Transitt-passasjer: Passasjerer som, ved ankomst til en flyplass, reiser videre med samme fly og samme rutenummer.
+> * Transfer-passasjer: Passasjerer som, ved ankomst til en flyplass, reiser videre med et annet fly og et annet rutenummer. Passasjeren foretar et flybytte.
+* Passasjerer om bord ved ankomst: 
+> * Passasjerer som ikke forlater flyet (transit ved ankomst)
+> * Passasjerer som forlater flyet (avstigende) kan videre grupperes etter:
+>> * Passasjerer som forlater flyet og som avslutter flyreisen> 
+>>  * Passasjerer som forlater flyet og som går over i et annet fly (transfer ved ankomst)
+
 
 
