@@ -79,6 +79,11 @@ For å estimere omsetning som tas med inn i Norge fra butikker på flyplasser hv
 > * Passasjerer som forlater flyet (avstigende) kan videre grupperes etter:
 >> * Passasjerer som forlater flyet og som avslutter flyreisen> 
 >>  * Passasjerer som forlater flyet og som går over i et annet fly (transfer ved ankomst)
-
-
+* Passasjerer om bord ved avgang grupperes tilsvarende:
+> * Passasjerer som allerede sitter i flyet (transit ved avgang)
+> * Passasjerer som går om bord i flyet (påstigende) kan vidare grupperes etter:
+>> * Passasjerer som går om bord og som starter flyreisen
+>> * Passasjerer som går om bord og som kommer fra et annet fly (transfer ved avgang)
+Transit- og transferpassasjerene på lufthavnen telles to ganger.
+* Med kommersiell trafikk menes all trafikk som innebærer transport av passasjerer eller gods mot betaling. Det er: Passasjerflygning i regelbunden trafikk; Passasjerflygning ikke i regelbunden trafikk; Fraktflyging; Helikopterflyging til kontinentalsokkelen; Annen kommersiell helikopterflyging; og Annen kommersiell flyging.
 
