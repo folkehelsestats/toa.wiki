@@ -98,4 +98,5 @@ I tråd med FHIs kode benyttes passasjertall på følgende måte:
 * For å få TotalRute legg sammen AvgangRute og AnkomstRute minus BytteRute
 * For å få TotalCharter legg sammen AvgangCharter og AnkomstCharter minus BytteCharter
 
-
+# Databehandling
+* Omsetning for Haugesund Q1 og delvis Q2 i 2023 er kun levert i antall på overordnede varegrupper. Vi ønsker tall for omsetning i liter. Estimering av omsetning i liter ble basert på antall (som var tilgjengelig) ved å beregne en konverteringsfaktor fra antall til liter (estimere flaskestørrelse). Flaskestørrelsen kan variere mellom varegruppene (øl, vin, hetvin og brennevin), men ser ut til å være relativt stabil for øl, hetvin og vin. For brennevin var det større variasjon i flaskestørrelse (tequila og vodka selges i større grad i større flasker enn f.eks. likør og aperitif). For brennevin ble derfor l-til-antall-konverteringsfaktoren vektet etter andel omsatt brennevin for undergruppene etter kvartal basert på kvartaler med kjent omsatt mengde i liter og antall. Andre metoder ble vurdert til å estimere liter for Q1 og Q2, men pga få datapunkter fra Haugesund og større variasjoner mellom flyplasser og sesong, ble denne metoden valgt i dette tilfellet.
