@@ -9,13 +9,14 @@ Vær oppmerksom på kvote-endringer som kan påvirke omsetning i Taxfree-handele
 ## Omsetningstall
 Omsetningstall fås fra Airport Retail Norge (ARN) og Travel Retail Norge (TRN). Tallene leveres i rapporter med omsetning (i kg, liter og/eller enhet) etter spesifiserte varegrupper/kategorier. 
 
-Omsetningstall leveres, der mulig, etter om salget gjelder i butikk ved ankomst eller avgang. For noen butikker på noen flyplasser er det ikke mulig å skille dette. For disse butikkene/flyplassene, estimeres kjøpet som tas inn i landet ved bruk av passasjertall fra SSB (se mer under). 
+Omsetningstall leveres, der mulig, etter om salget gjelder i butikk ved ankomst eller avgang. For noen butikker på noen flyplasser er det ikke mulig å skille dette. For disse butikkene/flyplassene, estimeres kjøpet som tas inn i landet ved bruk andeler fra flyplasser som skiller på omsetning etter ankomst og avgang, varegruppe, kvartal, og andel ankomstpassasjerer fra utlandet. 
 
 
 ## Varegrupper
 Detalj på varegruppene kan variere mellom leverandører og slås sammen for å få overordnede varegrupper på følgende nivå:
 * Brennevin
-* Vin (og hetvin)
+* Hetvin
+* Vin
 * Øl
 
 ARN leverer omsetning etter følgende kategorier per 2022 (tidligere leveranser kan variere):
@@ -69,7 +70,7 @@ Følgende ut- og innfartssteder får vi tall fra fra ARN og TRN, per 2025:
 Fra tidligere leveranser er også Fagernes og Lakselv flyplass med.
 
 ## Flypassasjerer
-For å estimere omsetning som tas med inn i Norge fra butikker på flyplasser hvor det ikke skilles mellom butikker for ankomst og avgang, estimeres dette ved bruk av passasjertall fra de ulike flyplassene med omsetning. Passasjertall hentes fra ssb.no (https://www.ssb.no/statbank/table/08507/). Det benyttes tall for kommersiell trafikk: passasjerer om bord ved ankomst (fra rutefly/regelbunden trafikk og charter/passasjerflygning i ikke-regelbunden trafikk), og tilsvarende for avgang, bytte (transfer) og transitt. SSB har følgende relevante definisjoner (https://www.ssb.no/transport-og-reiseliv/luftfart/statistikk/lufttransport#om-statistikken):
+For å estimere omsetning som tas med inn i Norge fra butikker på flyplasser hvor det ikke skilles mellom butikker for ankomst og avgang, estimeres dette ved bruk av blant annet passasjertall fra de ulike flyplassene med omsetning. Passasjertall hentes fra ssb.no (https://www.ssb.no/statbank/table/08507/). Det benyttes tall for kommersiell trafikk: passasjerer om bord ved ankomst (fra rutefly/regelbunden trafikk og charter/passasjerflygning i ikke-regelbunden trafikk), og tilsvarende for avgang, bytte (transfer) og transitt. SSB har følgende relevante definisjoner (https://www.ssb.no/transport-og-reiseliv/luftfart/statistikk/lufttransport#om-statistikken):
 * Utenlandsflyging: Flyving mellom en norsk og utenlandsk lufthavn.
 * Flypassasjer: Avgrenset til 1 person og 1 flyging (en person og en reise mellom 2 lufthavner). Dette er ikke det same som en flyreise, da dette ofte kan væra en person på flere flyginger (mer enn 2 lufthavner) med transfer eller transit på en eller flere lufthavner.
 > * Transitt-passasjer: Passasjerer som, ved ankomst til en flyplass, reiser videre med samme fly og samme rutenummer.
